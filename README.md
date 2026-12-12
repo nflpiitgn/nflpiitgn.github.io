@@ -33,7 +33,8 @@ The site ships with six colour schemes:
 
 | Name | Code | Look |
 |---|---|---|
-| Lal Minar | `lalminar` | Brick red and ink on white (default) |
+| Brochure | `brochure` | Blue Dianne, Crusta, Bright Sun, Olivine and Patina, as in the brochure (default) |
+| Lal Minar | `lalminar` | Brick red and ink on white |
 | Sabarmati | `sabarmati` | River teal, mint and deep slate |
 | Gulmohar | `gulmohar` | Flame orange-red on warm cream, with maroon |
 | Indian Roller | `roller` | Electric indigo with turquoise |
@@ -41,7 +42,7 @@ The site ships with six colour schemes:
 | Bandhani | `bandhani` | Gujarati tie-dye: magenta and marigold on off-white |
 
 - **Preview a scheme:** add `?scheme=` and a code to any page address, for example `https://<username>.github.io/<repo>/?scheme=gulmohar`. Links between pages keep the scheme.
-- **Change the default for everyone:** open `assets/scheme.js` and change `DEFAULT_SCHEME = 'lalminar'` to another code, then commit.
+- **Change the default for everyone:** open `assets/scheme.js` and change `DEFAULT_SCHEME = 'brochure'` to another code, then commit.
 
 ## Editing
 
